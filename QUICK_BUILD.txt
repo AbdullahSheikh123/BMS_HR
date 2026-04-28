@@ -1,0 +1,37 @@
+========================================
+QUICK BUILD GUIDE - Python Biometric App
+========================================
+
+METHOD 1: Automated Build (Easiest)
+------------------------------------
+1. Double-click: build_exe.bat
+2. Wait for completion (2-5 minutes)
+3. Find executable: dist\BiometricAttendanceApp.exe
+
+METHOD 2: Manual Build
+------------------------------------
+1. Open Command Prompt in this folder
+2. Run these commands:
+
+   pip install pyinstaller
+   pip install -r requirements.txt
+   
+   pyinstaller --name="BiometricAttendanceApp" --onefile --windowed --add-data "sembast_db.py;." --hidden-import=ttkbootstrap --hidden-import=tkcalendar --hidden-import=zk --hidden-import=requests --hidden-import=sembast_db --collect-all ttkbootstrap --collect-all tkcalendar main.py
+
+3. Find executable: dist\BiometricAttendanceApp.exe
+
+USING THE EXECUTABLE
+------------------------------------
+- Copy dist\BiometricAttendanceApp.exe to any Windows PC
+- No Python installation needed!
+- Double-click to run
+- Database will be created automatically
+
+TROUBLESHOOTING
+------------------------------------
+- If build fails: Make sure Python 3.11+ is installed
+- If exe doesn't run: Check antivirus (may flag it)
+- For detailed help: See BUILD_GUIDE.md
+
+========================================
+
